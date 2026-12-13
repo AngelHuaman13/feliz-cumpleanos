@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modo Chibi · KillerUwU13_VT</title>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;min-height:100vh;background-color:#05030a;color:#fff4f8;font-family:'Nunito',sans-serif;text-align:center;
+    background-image:radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 90px 70px,#ffc2d9,transparent),radial-gradient(1px 1px at 160px 120px,#fff,transparent);
+    background-size:200px 200px;overflow-x:hidden}
+  main{padding:3rem 6vw 5rem}
+  h1{font-family:'Bagel Fat One',cursive;font-weight:400;color:#ffc2d9;font-size:clamp(2.2rem,7vw,4.5rem);text-shadow:0 0 24px #e0102a;margin:0 0 .5rem}
+  .fotos{display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:center;margin:2rem 0}
+  .fotos img{max-width:min(380px,90vw);border-radius:20px;box-shadow:0 0 40px rgba(224,16,42,.45)}
+  .btn{background:#e0102a;color:#fff;border:0;border-radius:999px;padding:.9rem 2rem;font:700 1.1rem 'Nunito',sans-serif;cursor:pointer;text-decoration:none;display:inline-block}
+  .btn:hover{box-shadow:0 6px 24px rgba(224,16,42,.6)}
+  #frase{font-family:'Bagel Fat One',cursive;font-size:1.6rem;color:#ffc2d9;min-height:3rem;margin:1.5rem 0}
+  .volver{display:block;margin-top:2.5rem;color:#ffc2d9}
+  :focus-visible{outline:3px solid #ffc2d9;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Modo Chibi 🌙</h1>
+  <p>Aquí vive la versión pequeña y traviesa de KillerUwU13_VT.</p>
+  <div class="fotos">
+    <img src="img/Killerchibi.PNG" alt="Killercita en versión chibi">
+    <img src="img/killer4.png" alt="Killercita chibi con gafas">
+  </div>
+  <button id="caos" class="btn">Botón del caos 💥</button>
+  <p id="frase" aria-live="polite">No lo toques... o sí.</p>
+  <a class="volver" href="index.html">← Volver al cumpleaños</a>
+</main>
+<script>
+  const frases = [
+    "Alerta: exceso de ternura detectado 🚨",
+    "Killercita ha ganado +100 de carisma",
+    "Jumpi te odia, pero te quiere 💖",
+    "Hoy se permite comer pastel sin culpa 🎂",
+    "Error 13: demasiada gente te quiere",
+    "Modo travieso activado 😼"
+  ];
+  const emojis = ["❤️","⭐","🎂","🖤","🌙","✨"];
+  document.getElementById('caos').onclick = () => {
+    document.getElementById('frase').textContent = frases[Math.floor(Math.random() * frases.length)];
+    for (let i = 0; i < 30; i++){
+      const e = document.createElement('span');
+      e.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      Object.assign(e.style,{position:'fixed',left:Math.random()*100+'vw',top:'-40px',fontSize:'1.8rem',pointerEvents:'none',
+        transition:`transform ${2+Math.random()*2}s ease-in, opacity 3s`});
+      document.body.appendChild(e);
+      requestAnimationFrame(() => { e.style.transform = `translateY(110vh) rotate(${Math.random()*540}deg)`; e.style.opacity = 0; });
+      setTimeout(() => e.remove(), 4500);
+    }
+  };
+</script>
+</body>
+</html>

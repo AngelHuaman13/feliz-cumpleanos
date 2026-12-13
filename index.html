@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feliz cumpleaños, KillerUwU13_VT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bienvenida" class="bienvenida">
+  <p>Hay algo para ti, KillerUwU13_VT</p>
+  <button id="btn-entrar" class="btn">Toca para entrar 🎁</button>
+</div>
+
+<canvas id="particulas" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <div class="hero-texto">
+    <h1>Feliz cumpleaños,<br>Killercita</h1>
+    <p class="usuario">KillerUwU13_VT</p>
+    <p id="subtitulo">Preparé algo para ti.</p>
+    <div id="contador" class="contador" aria-live="polite"></div>
+    <button id="btn-regalo" class="btn">Abrir regalo 🎁</button>
+  </div>
+  <img class="hero-img" src="img/principal.png" alt="Killercita sentada en el bosque">
+</header>
+
+<main>
+  <section id="galeria">
+    <h2>Galería</h2>
+    <div class="grid" id="grid-galeria"></div>
+  </section>
+
+  <section id="razones">
+    <h2>13 razones por las que eres increíble</h2>
+    <p class="ayuda">Toca cada número para descubrirlas.</p>
+    <div class="razones-grid" id="razones-grid"></div>
+  </section>
+
+  <section id="mensajes">
+    <h2>Mensajes para ti</h2>
+    <div class="muro" id="muro"></div>
+  </section>
+
+  <section id="juego">
+    <h2>Atrapa los corazones</h2>
+    <p>Mueve el mouse o el dedo para mover la canasta. Puntos: <strong id="puntos">0</strong></p>
+    <canvas id="lienzo-juego" width="480" height="560"></canvas>
+    <button id="btn-juego" class="btn">Jugar</button>
+  </section>
+
+  <section id="chat">
+    <h2>El chat te felicita</h2>
+    <div class="chat" id="chat-caja"></div>
+  </section>
+
+  <section id="cupones">
+    <h2>Cupones de regalo</h2>
+    <p class="ayuda">Toca cada uno para descubrir qué es.</p>
+    <div class="cupones-grid" id="cupones-grid"></div>
+  </section>
+
+  <section id="quiz">
+    <h2>¿Qué Killercita eres hoy?</h2>
+    <div id="quiz-caja"></div>
+  </section>
+
+  <section id="pastel">
+    <h2>Pide un deseo</h2>
+    <p class="ayuda">Apaga las 13 velas tocándolas.</p>
+    <div id="velas" class="velas"></div>
+    <div class="torta" aria-hidden="true">🎂</div>
+    <p id="deseo" class="deseo"></p>
+  </section>
+
+  <section id="carta">
+    <h2>Una carta para ti</h2>
+    <button id="sobre" class="sobre" aria-expanded="false">💌 Toca para abrir</button>
+    <article id="carta-texto" class="carta" hidden>
+      <p>Killercita,</p>
+      <p>TKM :3</p>
+      <p>Con cariño,<br>❤ Jumpi te Odia ❤</p>
+    </article>
+  </section>
+</main>
+
+<section class="entrada-chibi">
+  <h2>¿Quieres ver su lado más caótico?</h2>
+  <a class="btn" href="chibi.html">Entrar al Modo Chibi 🌙</a>
+</section>
+
+<footer class="pie">
+  <p>Hecho con cariño para <strong>KillerUwU13_VT</strong> por ❤ Jumpi te Odia ❤</p>
+  <p>
+    <a href="https://www.twitch.tv/TU_CANAL" target="_blank" rel="noopener">Twitch</a> ·
+    <a href="https://www.youtube.com/@TU_CANAL" target="_blank" rel="noopener">YouTube</a> ·
+    <a href="https://x.com/TU_CUENTA" target="_blank" rel="noopener">X</a>
+  </p>
+</footer>
+
+<button id="btn-musica" class="musica" aria-label="Música">🎵</button>
+<audio id="audio" src="audio/musica.mp3" loop></audio>
+
+<div id="visor" class="visor" hidden><img alt=""></div>
+<script src="js/script.js"></script>
+</body>
+</html>
